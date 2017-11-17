@@ -18,6 +18,7 @@ Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen K
 ## Steps
 
 * Generiere React Skeleton mit hilfe von https://www.fullstackreact.com/p/using-webpack-with-create-react-app/
+* bei bedarf erweitern um redux, redux-actions (redux-forge), redux-form, react-toolbox, ramda
 * Vorerst alles in memory
 * Es wird **eine** Todo liste angelegt mit Zielen ect
 * Mehrere Listen nebeneinander darstellen

@@ -18,8 +18,8 @@ Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen K
 ## Steps
 
 * Generiere React Skeleton mit hilfe von https://www.fullstackreact.com/p/using-webpack-with-create-react-app/
-* Es wird eine Todo liste angelegt mit Zielen ect
+* Es wird **eine** Todo liste angelegt mit Zielen ect
 * Mit Drag und drop kann ich die abgearbeiteten Karten in den Bearbeitungsreiter oder in den Done Reiter ablegen
 * Kalender - 'Due to' property
 * Mini Toggle Pro Card (Start, Pause, Weiter, Ende)
-* Es werden Programmiersprachen angegeben die im späteren verlauf ergenzt oder ausgetauscht werden können. In der Ersten Version wird nur Javascript auswählbar sein.
+* Es werden Programmiersprachen angegeben die im späteren verlauf ergänzt oder ausgetauscht werden können. In der Ersten Version wird nur Javascript auswählbar sein.

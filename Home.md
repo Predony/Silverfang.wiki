@@ -5,18 +5,21 @@ In dem sogenannten Kanban-Tool für Programmierer werde ich versuchen ein Manage
 speziell, aber nicht nur, für Programmierer gut geeignet ist. Bei großen Projekten gibt es eine lange Planungszeiten.
 Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen Kanban tafel sein. Das Projekt wird mit Javascript programmiert.
 
+## Technologien
+
 * Frontend: werde ich entwerder *react* ~oder angular benutzen~
-* css: bootstrap oder material design oder klassisch
-* backend: node.js
-* datenbank: mongoDb
-* zusätzlich werden noch einige frameworks benutzen zb express oder hapi
+* css: http://react-toolbox.io
+* drag & drop https://github.com/atlassian/react-beautiful-dnd
+* backend: node.js hapi
+* datenbank: mongoDb/mongoose
 * ~Es wird eine Login Maske geben~
 * ~Die App wird mit dem Framework Elektron Desktopfähig gemacht und mit~
 
+## Steps
 
-* Es wird ein Projekt angelegt mit Titel
-* Es werden Programmiersprachen angegeben die im späteren verlauf ergenzt oder ausgetauscht werden können. In der Ersten Version wird nur Javascript auswählbar sein.
+* Generiere React Skeleton mit hilfe von https://www.fullstackreact.com/p/using-webpack-with-create-react-app/
 * Es wird eine Todo liste angelegt mit Zielen ect
 * Mit Drag und drop kann ich die abgearbeiteten Karten in den Bearbeitungsreiter oder in den Done Reiter ablegen
 * Kalender - 'Due to' property
 * Mini Toggle Pro Card (Start, Pause, Weiter, Ende)
+* Es werden Programmiersprachen angegeben die im späteren verlauf ergenzt oder ausgetauscht werden können. In der Ersten Version wird nur Javascript auswählbar sein.

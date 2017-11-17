@@ -21,7 +21,7 @@ Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen K
 * bei bedarf erweitern um redux, redux-actions (redux-forge), redux-form, react-toolbox, ramda
 * Vorerst alles in memory
 * Es wird **eine** Todo liste angelegt mit Zielen ect
-* Mehrere Listen nebeneinander darstellen
+* Mehrere Listen nebeneinander darstellen (flex-box oder **css-grid**)
 * Simple Card Component
 * Mit Drag und drop kann ich die abgearbeiteten Karten in den Bearbeitungsreiter oder in den Done Reiter ablegen
 * Bewegen von Cards innerhalb einer liste

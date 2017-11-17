@@ -15,7 +15,7 @@ Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen K
 * ~Es wird eine Login Maske geben~
 * ~Die App wird mit dem Framework Elektron Desktopfähig gemacht und mit~
 
-## Steps
+## Steps bis Freitag 24.11.2017
 
 * Generiere React Skeleton mit hilfe von https://www.fullstackreact.com/p/using-webpack-with-create-react-app/
 * bei bedarf erweitern um redux, redux-actions (redux-forge), redux-form, react-toolbox, ramda
@@ -26,6 +26,9 @@ Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen K
 * Mit Drag und drop kann ich die abgearbeiteten Karten in den Bearbeitungsreiter oder in den Done Reiter ablegen
 * Bewegen von Cards innerhalb einer liste
 * Bewegen von Cards zwischen Listen
+
+## Weitere Steps
+
 * Anbindung an Backend
 * Erzeugen neuer Tasks (Card)
 * Cards erweitern

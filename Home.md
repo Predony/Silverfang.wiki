@@ -18,8 +18,16 @@ Die App wird in erster Linie zum notieren von Aufgaben wie auf einer Üblichen K
 ## Steps
 
 * Generiere React Skeleton mit hilfe von https://www.fullstackreact.com/p/using-webpack-with-create-react-app/
+* Vorerst alles in memory
 * Es wird **eine** Todo liste angelegt mit Zielen ect
+* Mehrere Listen nebeneinander darstellen
+* Simple Card Component
 * Mit Drag und drop kann ich die abgearbeiteten Karten in den Bearbeitungsreiter oder in den Done Reiter ablegen
-* Kalender - 'Due to' property
-* Mini Toggle Pro Card (Start, Pause, Weiter, Ende)
+* Bewegen von Cards innerhalb einer liste
+* Bewegen von Cards zwischen Listen
+* Anbindung an Backend
+* Erzeugen neuer Tasks (Card)
+* Cards erweitern
+* Kalender - Task Fälligkeitsdatum
+* Mini Toggle (Time Tracking) Pro Card (Start, Pause, Weiter, Ende)
 * Es werden Programmiersprachen angegeben die im späteren verlauf ergänzt oder ausgetauscht werden können. In der Ersten Version wird nur Javascript auswählbar sein.
